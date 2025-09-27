@@ -1,7 +1,3 @@
-- Metabase
-email: root@mail.com
-password: password “root123
-
 # Proyek Akhir: Menyelesaikan Permasalahan Perusahaan Edutech
 
 ## Business Understanding
